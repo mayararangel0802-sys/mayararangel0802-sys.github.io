@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz - Áreas da Ciência da Computação</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <script src="js/quiz.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <i class="fa-solid fa-code"></i> Meu Futuro <span>Tech</span>
+        </div>
+        <nav class="links-menu">
+            <a href="index.html">Início</a>
+            <a href="areas.html">Áreas</a>
+            <a href="quiz.html" class="ativo">Quiz</a>
+        </nav>
+    </header>
+
+    <section class="quiz-areas" id="quiz-areas">
+        <div class="quiz-intro">
+            <p class="destaque">DESCUBRA SEUS INTERESSES</p>
+            <h2>Qual área da Computação combina com seus interesses?</h2>
+            <p>Responda às perguntas pensando no que você teria curiosidade de aprender ou fazer. No final, você verá algumas áreas para explorar.</p>
+            <p class="quiz-aviso">Este quiz é apenas um guia de exploração: não é um teste psicológico e não determina sua carreira.</p>
+        </div>
+
+        <form id="quiz-form">
+            <fieldset class="quiz-pergunta">
+                <legend>1. Qual tipo de desafio parece mais interessante?</legend>
+                <label><input type="radio" name="q1" value="web,software" required> Criar um site ou aplicativo que as pessoas possam usar.</label>
+                <label><input type="radio" name="q1" value="ux,grafica"> Pensar em como uma interface funciona ou como imagens são criadas.</label>
+                <label><input type="radio" name="q1" value="dados,engenhariaDados"> Encontrar padrões em informações e organizar muitos dados.</label>
+                <label><input type="radio" name="q1" value="redes,seguranca,suporte"> Descobrir por que um sistema ou computador não está funcionando.</label>
+            </fieldset>
+
+            <fieldset class="quiz-pergunta">
+                <legend>2. Em um projeto, qual atividade você escolheria primeiro?</legend>
+                <label><input type="radio" name="q2" value="web,software" required> Planejar e programar as funcionalidades.</label>
+                <label><input type="radio" name="q2" value="ux"> Entender as necessidades das pessoas que vão usar o produto.</label>
+                <label><input type="radio" name="q2" value="dados,ia,pesquisa"> Investigar informações para responder a uma pergunta.</label>
+                <label><input type="radio" name="q2" value="redes,seguranca,suporte"> Verificar a infraestrutura, a conexão e a segurança.</label>
+            </fieldset>
+
+            <fieldset class="quiz-pergunta">
+                <legend>3. Qual resultado daria mais satisfação a você?</legend>
+                <label><input type="radio" name="q3" value="web,software" required> Ver uma aplicação funcionando do começo ao fim.</label>
+                <label><input type="radio" name="q3" value="dados,engenhariaDados"> Transformar dados desorganizados em informações úteis.</label>
+                <label><input type="radio" name="q3" value="ia,pesquisa"> Testar uma ideia e descobrir algo que não estava claro antes.</label>
+                <label><input type="radio" name="q3" value="ux,grafica"> Criar uma experiência visual clara, acessível ou interativa.</label>
+            </fieldset>
+
+            <fieldset class="quiz-pergunta">
+                <legend>4. Que tipo de problema você teria vontade de investigar?</legend>
+                <label><input type="radio" name="q4" value="seguranca" required> Como proteger informações e encontrar vulnerabilidades.</label>
+                <label><input type="radio" name="q4" value="redes,suporte"> Por que dispositivos, redes ou serviços estão falhando.</label>
+                <label><input type="radio" name="q4" value="dados,ia"> O que os dados revelam e quais padrões podem ser encontrados.</label>
+                <label><input type="radio" name="q4" value="software,web"> Como projetar e melhorar um sistema para ele funcionar bem.</label>
+            </fieldset>
+
+            <fieldset class="quiz-pergunta">
+                <legend>5. Qual tema você teria mais curiosidade de estudar?</legend>
+                <label><input type="radio" name="q5" value="ia,pesquisa" required> Como sistemas inteligentes identificam padrões e fazem previsões.</label>
+                <label><input type="radio" name="q5" value="grafica,ux"> Como computadores produzem imagens e como as pessoas interagem com elas.</label>
+                <label><input type="radio" name="q5" value="engenhariaDados,dados"> Como armazenar, organizar e analisar grandes quantidades de dados.</label>
+                <label><input type="radio" name="q5" value="redes,seguranca"> Como computadores se comunicam e como essas conexões são protegidas.</label>
+            </fieldset>
+
+            <fieldset class="quiz-pergunta">
+                <legend>6. Como você prefere abordar um problema?</legend>
+                <label><input type="radio" name="q6" value="pesquisa,dados,ia" required> Formular perguntas, testar hipóteses e analisar resultados.</label>
+                <label><input type="radio" name="q6" value="software,web"> Dividir o problema em etapas e construir uma solução.</label>
+                <label><input type="radio" name="q6" value="ux,grafica"> Observar a experiência de uso e experimentar diferentes ideias visuais.</label>
+                <label><input type="radio" name="q6" value="suporte,redes,seguranca"> Examinar o que está acontecendo e localizar a causa de uma falha.</label>
+            </fieldset>
+
+            <fieldset class="quiz-pergunta">
+                <legend>7. Qual tarefa parece mais próxima dos seus interesses?</legend>
+                <label><input type="radio" name="q7" value="engenhariaDados,dados" required> Preparar dados para que possam ser consultados e analisados.</label>
+                <label><input type="radio" name="q7" value="web,software"> Desenvolver uma funcionalidade nova para um aplicativo.</label>
+                <label><input type="radio" name="q7" value="ia,pesquisa"> Comparar métodos e avaliar qual produz melhores resultados.</label>
+                <label><input type="radio" name="q7" value="ux,grafica"> Criar e testar uma interface ou representação visual.</label>
+            </fieldset>
+
+            <fieldset class="quiz-pergunta">
+                <legend>8. O que você gostaria de melhorar com a tecnologia?</legend>
+                <label><input type="radio" name="q8" value="web,software,ux" required> A forma como as pessoas usam serviços e ferramentas digitais.</label>
+                <label><input type="radio" name="q8" value="dados,ia,engenhariaDados"> A compreensão de informações para apoiar decisões.</label>
+                <label><input type="radio" name="q8" value="seguranca,redes,suporte"> A segurança, a estabilidade e o funcionamento dos sistemas.</label>
+                <label><input type="radio" name="q8" value="pesquisa,grafica,ia"> Criar ou investigar métodos e tecnologias novas.</label>
+            </fieldset>
+
+            <div class="quiz-acoes">
+                <button type="submit">Ver minhas áreas de interesse</button>
+                <button type="reset" class="quiz-limpar">Recomeçar</button>
+            </div>
+        </form>
+
+        <div id="quiz-resultado" class="quiz-resultado" aria-live="polite" hidden></div>
+    </section>
+
+    <footer>
+        <div class="logo">
+            <i class="fa-solid fa-code"></i> Meu Futuro <span>Tech</span>
+        </div>
+        <p>&copy; 2026 - Desenvolvido por Mayara e Milena. Todos os direitos reservados.</p>
+    </footer>
+</body>
+
+</html>
